@@ -22,7 +22,7 @@ import re
 import urllib.request
 
 # minecraft-data commit the definitions are generated from
-DEFAULT_REF = "095709f3ad62b043069141dc127fc80ef6cd10fa"
+DEFAULT_REF = "f389277c216ea12241899bc2229f24ad891ca425"
 RAW_URL = "https://raw.githubusercontent.com/PrismarineJS/minecraft-data/{ref}/data/{path}"
 # 1.8, oldest version supported by SniffCraft
 DEFAULT_MIN_PROTOCOL = 47
